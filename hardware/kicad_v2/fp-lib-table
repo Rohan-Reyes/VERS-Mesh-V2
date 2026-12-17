@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "VERS")(type "KiCad")(uri "${KIPRJMOD}/VERS.pretty")(options "")(descr "VERS module footprints"))
+)

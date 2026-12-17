@@ -1,0 +1,129 @@
+(footprint "Mini560_Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mini560 buck breakout on 2x2 headers (outline approximate)")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "8f85ba08-52ab-423a-a467-e2a55088e792")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "13c25bd4-4a80-485c-a8e9-66624793cc07")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27fb05b0-ca5b-428d-831a-638264997d52")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8e10bcd-daf2-479b-bd8b-c357939242fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -10.15 -5.65)
+		(end 10.15 5.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "db71e2c7-de82-48a1-8442-7ff7c69620c1")
+	)
+	(fp_rect
+		(start -10.5 -6)
+		(end 10.5 6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d150fbf9-5b7f-476f-b112-f766e944060c")
+	)
+	(fp_rect
+		(start -10 -5.5)
+		(end 10 5.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0ffaf3a0-637e-4726-b0d8-8bb8911dfbac")
+	)
+	(pad "1" thru_hole rect
+		(at -8.8 -1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "3a8b26f0-304b-47b7-952b-6e72eec5f346")
+	)
+	(pad "2" thru_hole circle
+		(at -8.8 1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b93645f3-cf4d-4e2b-8020-d75feaaed019")
+	)
+	(pad "3" thru_hole circle
+		(at 8.8 -1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5a776afb-3019-4be2-a1f4-808c860ab0b1")
+	)
+	(pad "4" thru_hole circle
+		(at 8.8 1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "89b161d8-66e8-4eb3-8d49-804752ade404")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Mini560_Module.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

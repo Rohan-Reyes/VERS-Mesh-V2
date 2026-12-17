@@ -1,0 +1,129 @@
+(footprint "TP5100_Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TP5100 2S charger breakout on 2x2 headers (outline approximate)")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "0f8cce6b-6168-4adb-8e2e-2d7d024bb3b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b1d97e48-4382-49bd-a81b-b47a93da9f24")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3208fd0e-7925-4c20-9f3e-d5a5987874b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbaef8d8-750e-4cba-b54c-75fc27e53107")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.65 -8.15)
+		(end 12.65 8.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "fa017165-b402-41ee-9127-827ba9446e78")
+	)
+	(fp_rect
+		(start -13 -8.5)
+		(end 13 8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3dbe39b7-d3dc-4ddd-8ef9-d46372e96132")
+	)
+	(fp_rect
+		(start -12.5 -8)
+		(end 12.5 8)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "10716478-65f5-4ad3-90a8-50d406d7812d")
+	)
+	(pad "1" thru_hole rect
+		(at -11 -1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "b796def3-3b1d-46b4-83b8-e763007aadb3")
+	)
+	(pad "2" thru_hole circle
+		(at -11 1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "08033fd3-167e-46c4-9804-7d56a8f0b622")
+	)
+	(pad "3" thru_hole circle
+		(at 11 -1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e8c826fe-1768-4a82-a0b4-168c9203a931")
+	)
+	(pad "4" thru_hole circle
+		(at 11 1.27)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ae15bf51-346d-4d03-895b-87fb6567c2d8")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/TP5100_Module.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

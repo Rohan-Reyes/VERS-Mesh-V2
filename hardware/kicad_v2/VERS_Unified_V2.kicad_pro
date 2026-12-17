@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "filename": "VERS_Unified_V2.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.45,
+        "min_via_annular_width": 0.1,
+        "min_through_hole_diameter": 0.2,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.5,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08
+      },
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647
+      },
+      {
+        "name": "Power",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "priority": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Signal",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "priority": 1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+12V_RAW"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V_ENV"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V_USB"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BOOT_BTN"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BUZ_B"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BUZ_C"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "CC1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "CC2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ECHO_5V"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "EN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "GPS_EN"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "GPS_TX"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GPS_VCC"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "I2C_SCL"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "I2C_SDA"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "IO3_BUZ_TRIG"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "IO4_SOS_ECHO"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LED_A"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LORA_CS"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LORA_MISO"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LORA_MOSI"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LORA_RST"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LORA_SCK"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "SOIL_ADC"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "SOIL_SENSOR"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "STATUS_LED"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "USB_DM"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "USB_DP"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBAT"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "VBAT_ADC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VSYS"
+      }
+    ]
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  }
+}

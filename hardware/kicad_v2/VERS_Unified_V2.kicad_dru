@@ -1,0 +1,16 @@
+(version 1)
+(rule "SC7A20 LGA-12 0.5 mm pitch: pad-to-pad inside the package"
+  (condition "A.Parent == 'U3' && B.Parent == 'U3'")
+  (constraint clearance (min 0.1mm)))
+(rule "SC7A20 fan-out stubs next to the package pads"
+  (condition "A.intersectsCourtyard('U3') || B.intersectsCourtyard('U3')")
+  (constraint clearance (min 0.15mm)))
+(rule "ESP32-C3-WROOM-02 footprint thermal vias (0.2 mm drill)"
+  (condition "A.Parent == 'U1'")
+  (constraint hole_size (min 0.2mm)))
+(rule "USB-C D+/D- crossover next to the connector"
+  (condition "A.intersectsCourtyard('J1') || B.intersectsCourtyard('J1')")
+  (constraint clearance (min 0.15mm)))
+(rule "USB4105 locating pegs vs its own pads"
+  (condition "A.Parent == 'J1' && B.Parent == 'J1'")
+  (constraint hole_clearance (min 0.15mm)))
