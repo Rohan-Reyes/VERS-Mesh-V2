@@ -18,7 +18,12 @@
 #include <Preferences.h>
 #include <string.h>
 #include "mbedtls/md.h"
+// A private key in the git-ignored VersNetKey.local.h (tools/gen_netkey.py) takes precedence over the public demo key.
+#if __has_include("VersNetKey.local.h")
+#include "VersNetKey.local.h"
+#else
 #include "VersNetKey.h"
+#endif
 
 namespace vers_sec {
 

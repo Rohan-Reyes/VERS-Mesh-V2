@@ -47,7 +47,7 @@ using namespace vers_v2;
 #define ENV_TX_NORMAL_MS            20000
 #define ENV_TX_ALERT_MS             2500
 
-// --- SX1276 Registers ---
+// --- Ra-02 (SX1278) Registers ---
 #define REG_FIFO                0x00
 #define REG_OP_MODE             0x01
 #define REG_FRF_MSB             0x06
@@ -297,6 +297,10 @@ void setup() {
     makeNodeTag("V-Env", myMac, myNodeTag);
     vers_sys::watchdogBegin();
     sealer.begin(myMac);
+    if (vers_sec::usingDefaultKey())
+        Serial.println(F("[SEC] WARNING: public demo network key in use. Run tools/gen_netkey.py before deployment."));
+    if (!vers_sec::selfTest())
+        Serial.println(F("[SEC] ERROR: HMAC self-test failed."));
     vers_sys::banner("ENV", myNodeTag, sealer);
 
     pinMode(PIN_ULTRASONIC_TRIG, OUTPUT);

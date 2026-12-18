@@ -12,7 +12,7 @@ static constexpr const char* VERS_MESH_NETWORK_NAME = "VERS_BARANGAY_MESH_V2";
 static constexpr uint8_t     VERS_MESH_CHANNEL      = 1;
 static constexpr uint8_t     VERS_MESH_MAX_TTL      = 7;
 
-// LoRa RF parameters (matching EnvironmentNode SX1276 @ 433 MHz)
+// LoRa RF parameters (Ai-Thinker Ra-02, SX1278 @ 433 MHz)
 static constexpr float   VERS_LORA_FREQ_MHZ  = 433.0f;
 static constexpr float   VERS_LORA_BW_KHZ    = 125.0f;
 static constexpr uint8_t VERS_LORA_SF        = 10;

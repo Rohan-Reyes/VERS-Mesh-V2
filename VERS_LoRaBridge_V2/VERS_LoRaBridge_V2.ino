@@ -70,7 +70,7 @@ using namespace vers_v2;
 #define LORA_NORMAL_RELAY_MS    15000  // Max 1 non-critical telemetry relay to LoRa every 15s
 #define BRIDGE_DUP_CACHE_SIZE   32
 
-// --- Minimal SX1276 Register Definitions (433 MHz, SF10, BW 125kHz, SyncWord 0x12) ---
+// --- Minimal Ra-02 (SX1278) Register Definitions (433 MHz, SF10, BW 125kHz, SyncWord 0x12) ---
 #define REG_FIFO                0x00
 #define REG_OP_MODE             0x01
 #define REG_FRF_MSB             0x06
@@ -167,7 +167,7 @@ void markBridgeDup(const uint8_t mac[6], uint16_t seq) {
     bridgeDupCursor = (bridgeDupCursor + 1) % BRIDGE_DUP_CACHE_SIZE;
 }
 
-// --- SX1276 Low-Level SPI ---
+// --- Ra-02 (SX1278) Low-Level SPI ---
 uint8_t loraReadReg(uint8_t addr) {
     digitalWrite(PIN_LORA_CS, LOW);
     SPI.transfer(addr & 0x7F);
@@ -195,7 +195,7 @@ bool initSx1276() {
     SPI.begin(PIN_LORA_SCK, PIN_LORA_MISO, PIN_LORA_MOSI, PIN_LORA_CS);
     uint8_t ver = loraReadReg(REG_VERSION);
     if (ver != 0x12) {
-        Serial.printf("[LORA] Unexpected SX1276 version=0x%02X (expected 0x12)\n", ver);
+        Serial.printf("[LORA] Unexpected Ra-02 (SX1278) version=0x%02X (expected 0x12)\n", ver);
         return false;
     }
 
@@ -659,6 +659,10 @@ void setup() {
     makeNodeTag("V-Brg", mesh.selfMac(), bridgeTag);
     vers_sys::watchdogBegin();
     sealer.begin(mesh.selfMac());
+    if (vers_sec::usingDefaultKey())
+        Serial.println(F("[SEC] WARNING: public demo network key in use. Run tools/gen_netkey.py before deployment."));
+    if (!vers_sec::selfTest())
+        Serial.println(F("[SEC] ERROR: HMAC self-test failed."));
     vers_sys::banner("BRIDGE", bridgeTag, sealer);
     memset(pending, 0, sizeof(pending));
     Serial.printf("[GW] role=%s\n", GATEWAY_ROLE == GW_ROLE_PRIMARY ? "PRIMARY" : GATEWAY_ROLE == GW_ROLE_BACKUP ? "BACKUP" : "EXTENDER");

@@ -347,6 +347,10 @@ void setup() {
 
     makeNodeTag("V-Home", mesh.selfMac(), myNodeTag);
     sealer.begin(mesh.selfMac());
+    if (vers_sec::usingDefaultKey())
+        Serial.println(F("[SEC] WARNING: public demo network key in use. Run tools/gen_netkey.py before deployment."));
+    if (!vers_sec::selfTest())
+        Serial.println(F("[SEC] ERROR: HMAC self-test failed."));
     vers_sys::banner("HOME", myNodeTag, sealer);
     gps.begin();                                   // no-op cost when no module is fitted (~4 s detect)
     Serial.printf("[HOME V2] Started %s on ch %u\n", myNodeTag, VERS_MESH_CHANNEL);

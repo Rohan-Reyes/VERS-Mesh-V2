@@ -2,9 +2,11 @@
 /*
  * VERS network key (HMAC-SHA256, 32 bytes). Every node of one barangay network must carry the same key.
  *
- * THIS IS A PUBLIC DEMO KEY. Before any real deployment, generate a private one:
- *     python tools/gen_netkey.py > common/VersNetKey.h
- * and keep that file out of shared research packages / public repositories.
+ * THIS IS A PUBLIC DEMO KEY, used only when common/VersNetKey.local.h does not exist. Before any real
+ * deployment, generate a private key:
+ *     python tools/gen_netkey.py
+ * It writes common/VersNetKey.local.h, which is git-ignored and is used automatically by every build.
+ * Flash all nodes of one network from the same key file, and keep it out of shared packages.
  */
 #include <stdint.h>
 
